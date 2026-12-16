@@ -24,8 +24,8 @@
 	    width:210mm;
 	    margin: auto;
 	    margin-top: 5mm !important;
-	    line-height: 1.2;
-	    font-size: 15px;
+	    line-height: 1.1;
+	    font-size: 13px;
 	    -webkit-print-color-adjust: exact !important;
 		page-break-after: auto;
 	}
