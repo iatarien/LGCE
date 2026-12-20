@@ -195,14 +195,14 @@
 						
 					</tr>
 				@endforeach
+				<?php $disp = "display : none"; if($ville_fr =="Tamanrasset") { $disp = "";} ?> 
 				@if($j >= $n or $debut >= $tot)
-				<tr style="background-color : lightgray; display : none;">
+				<tr style="background-color : lightgray; {{$disp}}">
 					<td colspan="2">Total Programme </td>
                     <td>{{ number_format((float)$tots->AP_act, 2, ',', ' ')}}</td>
 					<td>{{ number_format((float)$tots->montant_cp, 2, ',', ' ')}}</td>
 					<td >{{ number_format((float)$tots->depenses, 2, ',', ' ')}}</td>
-					<td >{{ number_format((float)$tots->pays, 2, ',', ' ')}}</td>
-					<?php $solde = $tots->montant_cp - $tots->pays ?>
+					<?php $solde = $tots->AP_act - $tots->depenses ?>
 					<td >{{ number_format((float)$solde, 2, ',', ' ')}}</td>
 				</tr>
 				@endif
