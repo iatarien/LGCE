@@ -204,6 +204,9 @@
 					<td >{{ number_format((float)$tots->depenses, 2, ',', ' ')}}</td>
 					<?php $solde = $tots->AP_act - $tots->depenses ?>
 					<td >{{ number_format((float)$solde, 2, ',', ' ')}}</td>
+					<td></td>
+					<td >{{ number_format((float)$tots->pays, 2, ',', ' ')}}</td>
+					<td></td>
 				</tr>
 				@endif
 		</table>
